@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="pictures and music/favicon.ico">
+    <title>Zenék - Dante: Pokol</title>
+</head>
+<body>
+<header>
+<h1>Dante: Pokol</h1>
+<nav>
+<a class='menu' href='index.html'>Pokol 9 Köre</a>
+<a class='menu' href='music.html'>Zenék</a>
+</nav>
+</header>
+<div class="content music-box">
+    <h2>Zenék</h2>
+    <p class="subtitle">Itt olyan zenék találhatók, amelyek számomra kapcsolódnak a műhöz.
+        <br>
+    </p>
+    
+    <div class="player-list">
+        <div class="player-item">
+            <h3 class="title">A fájdalom köre</h3>
+            <p>Ez a zenerészlet számomra a pokol 4. köréhez kapcsolódik, ahol a bűnösök óriási súlyokat görgetnek. Az eredeti zene, ahonnan a zenerészletet átvettem: <br> Wheel of Pain - Conan the Barbarian </p>
+            <audio controls>
+                <source src="pictures and music/A_Pokol_4_köre .m4a" type="audio/mpeg">
+            </audio>
+        </div>
+        
+        <div class="player-item">
+            <h3 class="title">Kilenc körön át</h3>
+            <p>Ezt a zenét a mesterséges intelligencia segítségével hoztam létre a művel kapcsolatos benyomásaim alapján.</p>
+            <audio controls>
+                <source src="pictures and music/Kilenc_körön_át.mp3" type="audio/mpeg">
+            </audio>
+        </div>
+
+        <div class="player-item">
+            <h3 class="title">Megérkezés a pokolba</h3>
+            <p>Ez a zenerészlet a pokolba jutást, a pokol kapuját mutatja be, hogy milyen érzés lehetett meglátni a pokol bejáratát, és a pokol belsejét. A teljes zene, ahonnan átvettem ezt a zenerészletet: Modest Mussorgsky -  Baba-Jaga kunyhója</p>
+            <audio controls>
+                <source src="pictures and music/Megérkezés_a_pokolba.m4a" type="audio/mpeg">
+            </audio>
+        </div>
+    </div>
+</div>
+<script>
+const observer=new IntersectionObserver(entries=>{entries.forEach(e=>{if(e.isIntersecting)e.target.classList.add('show')})},{threshold:.2});document.querySelectorAll('section').forEach(s=>observer.observe(s));
+</script>
+<footer class="footer">
+    <div class="footer-content">
+        <h3>© Készítette: Csipkés Balázs</h3>
+        <p>2026.05.04.</p>
+         <div class="footer-bottom">
+            <p>Számalk-Szalézi Informatikai Technikum és Szakgimnázium</p>
+        </div>
+    </div>
+</footer>
+</body>
+</html>
+
+
+<!-- <div>
+<section id='music'><div class='card'>
+    <h2>Zenék</h2>
+    <h2 class='desc'>Háttérzenék Dante Poklához.</h2>
+    <audio controls loop><source src='pictures and music/Kilenc_körön_át.mp3' type='audio/mpeg'></audio>
+    <audio controls loop><source src='pictures and music/Arriving_at_the_Last_Gate.mp3' type='audio/mpeg'></audio>
+</section>
+</div>

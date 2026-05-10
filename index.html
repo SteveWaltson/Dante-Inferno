@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="pictures and music/favicon.ico">
+<title>Dante: Pokol</title>
+</head>
+<body>
+<header>
+<h1>Dante: Pokol</h1>
+<nav>
+<a class='menu' href='#home'>Pokol 9 Köre</a>
+<a class='menu' href='music.html'>Zenék</a>
+</nav>
+</header>
+<main class="hell-map-container">
+    <div id='home'>
+        <section>
+            <div class='card'>
+                <h2>Tölcsér</h2>
+                <p class='desc'>Én így képzelem el a pokol 9 körét. A tölcsérben víz van, és ahogy egyre megyünk lejjebb a pokolban, annál sötétebb lesz a víz. <br>Ezzel szimbolizálva a bűnök súlyát.</p>
+                <div class='fx'></div>
+            </div>
+        </section>
+    </div>
+
+    <div class="hell-funnel">
+        <!-- hullámok -->
+        <div class="wave" style="top: 14%;"></div>
+        <div class="wave" style="top: 25%;"></div>
+        <div class="wave" style="top: 35%;"></div>
+        <div class="wave" style="top: 45%;"></div>
+        <div class="wave" style="top: 55%;"></div>
+        <div class="wave" style="top: 65%;"></div>
+        <div class="wave" style="top: 75%;"></div>
+        <div class="wave" style="top: 88%;"></div>
+        <!-- A tölcsér rétegei és a számok -->
+        <div class="hell-node" style="top: 8%; left: 40%;" onclick="openModal(1)" >I.</div>
+        <div class="hell-node" style="top: 20%; left: 75%;" onclick="openModal(2)">II.</div>
+        <div class="hell-node" style="top: 30%; left: 25%;" onclick="openModal(3)">III.</div>
+        <div class="hell-node" style="top: 40%; left: 75%;" onclick="openModal(4)">IV.</div>
+        <div class="hell-node" style="top: 50%; left: 25%;" onclick="openModal(5)">V.</div>
+        <div class="hell-node" style="top: 60%; left: 75%;" onclick="openModal(6)">VI.</div>
+        <div class="hell-node" style="top: 70%; left: 25%;" onclick="openModal(7)">VII.</div>
+        <div class="hell-node" style="top: 80%; left: 70%;" onclick="openModal(8)">VIII.</div>
+        <div class="hell-node" style="top: 95%; left: 50%;" onclick="openModal(9)">IX.</div>
+    </div>
+</main>
+
+<div id="hell-modal" class="modal">
+    <div class="modal-content">
+        <span class="close-btn" onclick="closeModal()">&times;</span>
+
+        <h2 id="modal-title"></h2>
+        <hr>
+        <p id="modal-desc"></p>
+        <div class="modal-img-container">
+            <img id="modal-img" src="">
+        </div>
+    </div>
+</div>
+
+<!--<div id='home'>
+<section><div class='card'><h2>1. kör - Limbus</h2><p class='desc'>A kereszteletlenek és az erényes pogányok lakhelye. Nincs kín, csak örök vágyakozás.</p><div class='fx'>💧</div></div></section>
+<section><div class='card'><h2>2. kör - Buják</h2><p class='desc'>Azokat sodorja itt az örök szélvihar, akiket a vágy irányított.</p><div class='fx'>🌪️</div></div></section>
+<section><div class='card'><h2>3. kör - Torkosok</h2><p class='desc'>Örökös jégesőben és sárban fekszenek a falánkok.</p><div class='fx'>🌧️</div></div></section>
+<section><div class='card'><h2>4. kör - Fösvények</h2><p class='desc'>Hatalmas súlyokat görgetnek egymással szemben.</p><div class='fx'>🪙</div></div></section>
+<section><div class='card'><h2>5. kör - Haragosok</h2><p class='desc'>A Styx mocsarában vívják végtelen harcukat.</p><div class='fx'>🌊</div></div></section>
+<section><div class='card'><h2>6. kör - Eretnekek</h2><p class='desc'>Lángoló sírboltokban szenvednek a hitetlenek.</p><div class='fx'>🔥</div></div></section>
+<section><div class='card'><h2>7. kör - Erőszakosak</h2><p class='desc'>Vérben forró folyó, öngyilkosok erdeje és tüzes eső várja őket.</p><div class='fx'>🩸</div></div></section>
+<section><div class='card'><h2>8. kör - Csalók</h2><p class='desc'>Tíz árok (Malebolge) a különféle csalóknak.</p><div class='fx'>🌀</div></div></section>
+<section><div class='card'><h2>9. kör - Árulók</h2><p class='desc'>A befagyott Cocytus-tó, Lucifer birodalma.</p><div class='fx'>❄️</div></div></section>
+</div>-->
+
+<script>
+const observer=new IntersectionObserver(entries=>{entries.forEach(e=>{if(e.isIntersecting)e.target.classList.add('show')})},{threshold:.2});document.querySelectorAll('section').forEach(s=>observer.observe(s));
+</script> 
+<footer class="footer">
+    <div class="footer-content">
+        <h3>© Készítette: Csipkés Balázs</h3>
+        <p>2026.05.04.</p>
+         <div class="footer-bottom">
+            <p>Számalk-Szalézi Informatikai Technikum és Szakgimnázium</p>
+        </div>
+    </div>
+</footer>
+<script>
+    const hellData = {
+        
+        1: { 
+            title: "I. Kör: Limbus", 
+            desc: "„S e kínban egyetlen kínunk vagyon csak: remény nélkül vágyódni éltig-éltig.” <br> Azoknak a lakhelye, akik bűntelenül haltak meg, de nem részesültek keresztségben. Nem kínozzák őket, csak örök vágyódásban élnek Isten után.",
+            img: "pictures and music/1.kör.jpg"
+        },
+        
+        2: { title: "II. Kör: Szerelemvágyók (buják)", 
+             desc: "„A pokol-szél, mely pihenést nem ismer, hajtja a lelkeket s örvénybe rántja.” <br> Itt szenvednek azok, akik életükben a vágyat az ész elé helyezték. Sötét vihar sodorja őket megállás nélkül, jelképezve fékezhetetlen szenvedélyüket.",
+             img: "pictures and music/2.kör.png" },
+        
+        3: { title: "III. Kör: Torkosok", 
+             desc: "„Örök, átkozott, nehéz, hideg zápor szakad le rájuk, s egyhangun zuhog le, <br> minőségét s ütemét nem cserélve.” <br> A falánkok és torkosok köre. Itt örök jégesőben, hideg esőben és sárban fekszenek, miközben Cerberus, a háromfejű kutya marcangolja őket.",
+             img: "pictures and music/3.kör.jpg" },
+        
+        4: { title: "IV. Kör: Fösvények és tékozlók", 
+             desc: "„Itt több népet láttam, mint bárhol addig, mindkét felől, nagy üvöltés között, <br> mellel görgetve óriás súlyokat.” <br> Itt azok vannak, akik mértéktelenül gyűjtötték vagy szórták a pénzt. Hatalmas súlyokat kell egymással szemben görgetniük, miközben egymást szidják.",
+             img: "pictures and music/4.kör.jpg" },
+        
+        5: { title: "V. Kör: Haragosok", 
+            desc: "„Iszapba gyúrva mondják: 'Búsak voltunk az édes légben, melyet nap vidit fel, mert szívünkben a lusta gőz gomolygott...” <br> A Styx mocsarában a haragosok egymást tépik, míg a sár alatt a lusták (hernyók) sóhajtoznak, bugyborékoltatva a vizet.",
+             img: "pictures and music/5.kör.jpg"},
+        
+        6: { title: "VI. Kör: Eretnekek", 
+            desc: "„Mert sírok vannak ott minden irányban, s úgy teszik az egész helyet göröngyössé, hogy mindenütt láng csapkad köztük össze.” <br> Itt azok bűnhődnek, akik tagadták a lélek halhatatlanságát. Tüzes sírboltokban fekszenek, amelyek fedele nyitva marad az ítélet napjáig.",
+             img: "pictures and music/6.kör.jpg" },
+        
+        7: { title: "VII. Kör: Erőszakosok", 
+            desc: "„Vér-folyam az, melyben azok forrnak, kik bárki ellen erőszakot tettek.” <br> Három gyűrűre oszlik: <br> A felebarátaik (gyilkosok), önmaguk (öngyilkosok) és az Isten vagy a természet (istenkáromlók) ellen erőszakot elkövetők.",
+             img: "pictures and music/7.kör.jpg" },
+        
+        8: { title: "VIII. Kör: Csalók", 
+            desc: "„Van egy hely a Pokolban, Malebolge, csupa kő s tiszta vas-szín az egész, <br> mint a kerítés, amely körülfogja.” <br> Tíz bugyorra osztott mélyedés a különféle csalóknak: <br> hízelgők, jósolók, tolvajok, rossz tanácsadók.",
+             img: "pictures and music/8.kör.jpg" },
+        
+        9: { title: "IX. Kör: Árulók", 
+            desc: "„Ahol a bűnösök már mélyen álltak, s átlátszottak a jégen, mint a szalma az üvegben, s ki-ki másként feküdt ott.” <br> A pokol legmélye, a Cocytus befagyott tava. Itt a jégbe fagyva szenvednek azok, akik elárulták jótevőiket. A központban maga Lucifer rágja a legnagyobb árulókat.",
+             img: "pictures and music/9.kör.jpg" }
+    };
+
+        function openModal(kor) {
+        const modal = document.getElementById("hell-modal");
+        
+        // Szövegek frissítése
+        document.getElementById("modal-title").innerText = hellData[kor].title;
+        document.getElementById("modal-desc").innerHTML = hellData[kor].desc;
+        
+
+        const modalImg = document.getElementById("modal-img");
+        modalImg.src = hellData[kor].img; 
+
+        modal.style.display = "block";
+        setTimeout(() => {
+            modal.classList.add("show");
+        }, 10);
+    }
+    
+
+    function closeModal() {
+        const modal = document.getElementById("hell-modal");
+        modal.classList.remove("show"); // Elindítjuk a visszafelé animációt
+        
+        // Megvárjuk, amíg az animáció (0.6s) lefut, és csak utána tüntetjük el teljesen
+        setTimeout(() => {
+            modal.style.display = "none";
+        }, 600);
+    }
+
+    // Ha a modal mellé kattintunk, záródjon be
+    window.onclick = function(event) {
+        const modal = document.getElementById("hell-modal");
+        if (event.target == modal) {
+            closeModal();
+        }
+    }
+</script>
+</body>
+
+</html>
